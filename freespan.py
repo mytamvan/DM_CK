@@ -183,8 +183,6 @@ def mine_freespan(
         for item_rank in possible_items:
             item = frequent_items[item_rank]
             by_sid = occurrences[item]
-            # Mẫu cha chuẩn xóa lần xuất hiện ngoài cùng bên phải của mục
-            # có hạng nhỏ nhất. Chỉ thêm mục lặp sau lần xuất hiện cuối của nó.
             first_position = 0
             if item_rank == rank:
                 first_position = 1 + max(i for i, group in enumerate(pattern) if item in group)
